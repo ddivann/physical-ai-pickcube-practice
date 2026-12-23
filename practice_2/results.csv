@@ -1,0 +1,6 @@
+experiment,change,final_mean_reward,successes,total_episodes,grasps,delta_mean_reward,delta_successes
+baseline,default,1428.90,10,10,10,0,0
+num_envs_2048,num_envs=2048,1025.80,5,10,10,-403.10,-5
+box_target_strong,box_target=40.0,1099.44,0,10,0,-329.46,-10
+qpos_strong,robot_target_qpos=30.0,4536.66,0,10,0,3107.76,-10
+iters_500,max_iters=500,1184.05,8,10,10,-244.85,-2
